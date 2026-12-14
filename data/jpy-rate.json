@@ -1,13 +1,13 @@
 {
   "source": "中国银行 (Bank of China)",
   "sourceUrl": "https://www.boc.cn/sourcedb/whpj/",
-  "fetchedAt": "2026-12-13 16:29:29",
-  "publishedAt": "2026/12/13 10:30:00",
+  "fetchedAt": "2026-12-14 08:04:39",
+  "publishedAt": "2026/12/14 07:26:28",
   "currency": "JPY",
   "quoteUnit": "100 JPY",
   "refRate": 4.1492,
-  "buyRate": 4.1244,
-  "sellRate": 4.1562,
+  "buyRate": 4.1234,
+  "sellRate": 4.1552,
   "cnyToJpy": 24.101,
   "jpyToCny100": 4.1492
 }
