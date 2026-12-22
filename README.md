@@ -151,3 +151,15 @@ ZENTOOLS_PORT=9000 docker compose up -d
 ```
 
 每次推送到 `main` 或创建 `v*.*.*` 标签时，GitHub Actions 都会自动构建并发布双架构镜像。
+
+---
+
+## Support | 支持
+
+如果这个项目对你有帮助，欢迎赞赏支持！
+
+<p align="center">
+  <img src=".github/赞赏码.png" width="200" alt="赞赏码">
+  <br>
+  <sub>赞赏码</sub>
+</p>
